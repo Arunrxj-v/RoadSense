@@ -18,7 +18,7 @@ fun configuredValue(name: String): String? =
         ?: localProperties.getProperty(name)
 
 val roadsenseApiBaseUrl = configuredValue("ROADSENSE_API_BASE_URL")
-    ?: "https://server.tailda589d.ts.net/roadsense/api/v1"
+    ?: "http://100.103.46.28:5001/api/v1"
 val roadsenseIngestApiKey = configuredValue("ROADSENSE_INGEST_API_KEY") ?: ""
 
 if (roadsenseIngestApiKey.isBlank()) {
